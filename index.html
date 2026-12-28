@@ -49,6 +49,10 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .logo-strip{overflow:hidden;max-width:760px;margin:0 0 28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .logo-track{display:flex;align-items:center;gap:0;width:max-content;padding:6px 0;animation:logoLoop 24s linear infinite}
 .logo-strip:hover .logo-track{animation-play-state:paused}
+.tool-strip{max-width:none;margin:0}
+.tool-track{animation-duration:46s;padding-block:14px}
+.tool-logo{display:inline-flex;align-items:center;justify-content:center;width:74px;height:74px;margin-right:26px;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 28px rgba(20,60,35,.07)}
+.tool-logo img{width:38px;height:38px;object-fit:contain;display:block}
 @keyframes logoLoop{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .logo-item{display:inline-flex;align-items:center;gap:9px;margin-right:44px;font-weight:800;font-size:.98rem;color:var(--fg);white-space:nowrap}
 .logo-item img{width:27px;height:27px;object-fit:contain;display:block}
@@ -158,15 +162,18 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .chip:hover{border-color:#bfe8cf;color:var(--accent);background:var(--accent-soft)}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:stretch}
 @media(max-width:760px){.about-grid{grid-template-columns:1fr}}
-.about-text p{color:var(--fg-dim);font-size:1.02rem;line-height:1.75;margin:0 0 20px}
+.about-text{display:flex;flex-direction:column;justify-content:center}
+.about-text .sec-label{margin-bottom:30px}
+.about-text p{color:var(--fg-dim);font-size:1.14rem;line-height:2.05;margin:0 0 34px}
+.about-text p:last-child{margin-bottom:0}
 .about-text b{color:var(--fg)}
-.statline{display:flex;justify-content:space-between;gap:18px;padding-block:15px;border-top:1px solid var(--line);font-size:.9rem}
+.statline{display:flex;justify-content:space-between;gap:18px;padding-block:12px;border-top:1px solid var(--line);font-size:.9rem}
 .statline:last-child{border-bottom:1px solid var(--line)}
 .statline .k{color:var(--fg-faint);font-size:.72rem;font-weight:800;letter-spacing:.06em}
 .statline .v{color:var(--fg);font-weight:700;text-align:right}
-.about-photo{width:100%;aspect-ratio:1;border-radius:22px;overflow:hidden;margin-bottom:26px;border:1px solid var(--line);background:#eef3ef}
+.about-photo{width:100%;aspect-ratio:4/4.4;border-radius:22px;overflow:hidden;margin-bottom:26px;border:1px solid var(--line);background:#eef3ef}
 .about-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
 
 /* contact */
@@ -265,10 +272,6 @@ body.lb-locked{overflow:hidden}
 <section class="hero">
   <canvas id="net"></canvas>
   <div class="wrap hero-inner">
-    <div class="eyebrow">Abuja, FCT, Nigeria</div>
-    <div class="hero-avatar">
-      <img src="images/headshot.jpg" alt="Christopher Ajibade">
-      <div class="ha-txt">Hi, I'm <b>Chris</b>. This is my work.</div>
     </div>
     <h1 class="hero-title">50+ websites and Shopify stores, <em>turned</em> into iPhone and Android apps.</h1>
     <p class="hero-sub">I turn websites, web apps and Shopify stores into mobile apps. I also put apps on the App Store and Google Play. 50+ client projects done. Some are live on both stores now.</p><div class="logo-strip" aria-label="Tools I work with"><div class="logo-track"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span><span aria-hidden="true" style="display:contents"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span></span></div></div>
@@ -355,13 +358,7 @@ body.lb-locked{overflow:hidden}
 
 <section id="stack">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <div class="sec-label">Toolset</div>
-        <div class="sec-title">What I build with</div>
-      </div>
-    </div>
-    <div class="stack-row reveal" id="stackRow"></div>
+    <div class="logo-strip tool-strip" aria-label="Tools I work with"><div class="logo-track tool-track"><span class="tool-logo" title="React Native"><img src="https://cdn.simpleicons.org/react" alt="React Native logo" loading="lazy"></span><span class="tool-logo" title="Expo"><img src="https://cdn.simpleicons.org/expo" alt="Expo logo" loading="lazy"></span><span class="tool-logo" title="Flutter"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy"></span><span class="tool-logo" title="Capacitor"><img src="https://cdn.simpleicons.org/capacitor" alt="Capacitor logo" loading="lazy"></span><span class="tool-logo" title="App Store"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy"></span><span class="tool-logo" title="Google Play"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy"></span><span class="tool-logo" title="Shopify"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy"></span><span class="tool-logo" title="Base44"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy"></span><span class="tool-logo" title="Lovable"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy"></span><span class="tool-logo" title="Replit"><img src="https://cdn.simpleicons.org/replit" alt="Replit logo" loading="lazy"></span><span class="tool-logo" title="Supabase"><img src="https://cdn.simpleicons.org/supabase" alt="Supabase logo" loading="lazy"></span><span class="tool-logo" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js logo" loading="lazy"></span><span class="tool-logo" title="Stripe"><img src="https://cdn.simpleicons.org/stripe" alt="Stripe logo" loading="lazy"></span><span class="tool-logo" title="Wix"><img src="https://cdn.simpleicons.org/wix" alt="Wix logo" loading="lazy"></span><span class="tool-logo" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress" alt="WordPress logo" loading="lazy"></span><span class="tool-logo" title="GoDaddy"><img src="https://cdn.simpleicons.org/godaddy" alt="GoDaddy logo" loading="lazy"></span><span class="tool-logo" title="Figma"><img src="https://cdn.simpleicons.org/figma" alt="Figma logo" loading="lazy"></span><span class="tool-logo" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript" alt="TypeScript logo" loading="lazy"></span><span class="tool-logo" title="Tailwind"><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind logo" loading="lazy"></span><span class="tool-logo" title="n8n"><img src="https://cdn.simpleicons.org/n8n" alt="n8n logo" loading="lazy"></span><span class="tool-logo" title="Make"><img src="https://cdn.simpleicons.org/make" alt="Make logo" loading="lazy"></span><span class="tool-logo" title="Zapier"><img src="https://cdn.simpleicons.org/zapier" alt="Zapier logo" loading="lazy"></span><span class="tool-logo" title="GitHub"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo" loading="lazy"></span><span aria-hidden="true" style="display:contents"><span class="tool-logo" title="React Native"><img src="https://cdn.simpleicons.org/react" alt="React Native logo" loading="lazy"></span><span class="tool-logo" title="Expo"><img src="https://cdn.simpleicons.org/expo" alt="Expo logo" loading="lazy"></span><span class="tool-logo" title="Flutter"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy"></span><span class="tool-logo" title="Capacitor"><img src="https://cdn.simpleicons.org/capacitor" alt="Capacitor logo" loading="lazy"></span><span class="tool-logo" title="App Store"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy"></span><span class="tool-logo" title="Google Play"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy"></span><span class="tool-logo" title="Shopify"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy"></span><span class="tool-logo" title="Base44"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy"></span><span class="tool-logo" title="Lovable"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy"></span><span class="tool-logo" title="Replit"><img src="https://cdn.simpleicons.org/replit" alt="Replit logo" loading="lazy"></span><span class="tool-logo" title="Supabase"><img src="https://cdn.simpleicons.org/supabase" alt="Supabase logo" loading="lazy"></span><span class="tool-logo" title="Node.js"><img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js logo" loading="lazy"></span><span class="tool-logo" title="Stripe"><img src="https://cdn.simpleicons.org/stripe" alt="Stripe logo" loading="lazy"></span><span class="tool-logo" title="Wix"><img src="https://cdn.simpleicons.org/wix" alt="Wix logo" loading="lazy"></span><span class="tool-logo" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress" alt="WordPress logo" loading="lazy"></span><span class="tool-logo" title="GoDaddy"><img src="https://cdn.simpleicons.org/godaddy" alt="GoDaddy logo" loading="lazy"></span><span class="tool-logo" title="Figma"><img src="https://cdn.simpleicons.org/figma" alt="Figma logo" loading="lazy"></span><span class="tool-logo" title="TypeScript"><img src="https://cdn.simpleicons.org/typescript" alt="TypeScript logo" loading="lazy"></span><span class="tool-logo" title="Tailwind"><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind logo" loading="lazy"></span><span class="tool-logo" title="n8n"><img src="https://cdn.simpleicons.org/n8n" alt="n8n logo" loading="lazy"></span><span class="tool-logo" title="Make"><img src="https://cdn.simpleicons.org/make" alt="Make logo" loading="lazy"></span><span class="tool-logo" title="Zapier"><img src="https://cdn.simpleicons.org/zapier" alt="Zapier logo" loading="lazy"></span><span class="tool-logo" title="GitHub"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo" loading="lazy"></span></span></div></div>
   </div>
 </section>
 
@@ -623,13 +620,6 @@ body.lb-locked{overflow:hidden}
     labGrid.appendChild(el);
   });
 
-  var stackRow = document.getElementById('stackRow');
-  stack.forEach(function(s){
-    var el = document.createElement('div');
-    el.className = 'chip';
-    el.textContent = s;
-    stackRow.appendChild(el);
-  });
 
   function renderPricing(gridEl, list){
     list.forEach(function(p){
