@@ -38,14 +38,21 @@ section{padding:18px 0 0;position:relative}
 section>.wrap{background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.92);border-radius:30px;box-shadow:0 28px 70px rgba(20,60,35,.13),inset 0 1px 0 rgba(255,255,255,1),inset 0 -1px 0 rgba(20,60,35,.05);backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%);padding-block:44px}
 .hero{padding-top:18px}
 .hero-inner{padding-block:54px;position:relative;overflow:hidden}
-.hero-inner::before{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:url('images/portrait-bw.jpg') center 18%/cover no-repeat;filter:blur(16px) saturate(.85);opacity:.34;transform:scale(1.08);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);pointer-events:none}
+.hero-inner::before{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:url('images/portrait-bw.jpg') center 18%/cover no-repeat;filter:blur(6px) saturate(.95);opacity:.52;transform:scale(1.08);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);pointer-events:none}
 .hero-inner>*{position:relative;z-index:1}
-@media(max-width:760px){.hero-inner::before{width:78%;opacity:.20}}
+@media(max-width:760px){.hero-inner::before{width:78%;opacity:.34}}
 .eyebrow{font-size:.86rem;font-weight:750;letter-spacing:0;text-transform:none;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:20px}
 .eyebrow .rule{width:30px;height:2px;background:var(--accent);border-radius:2px}
-h1.hero-title{font-weight:800;font-size:clamp(2.5rem,6vw,4.9rem);line-height:1.02;letter-spacing:-.045em;text-wrap:balance;margin:0 0 20px;max-width:13ch}
+h1.hero-title{font-weight:800;font-size:clamp(2.3rem,5vw,4.15rem);line-height:1.05;letter-spacing:-.045em;text-wrap:balance;margin:0 0 20px;max-width:17ch}
 h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-decoration-color:#8fd6a8;text-decoration-thickness:.09em;text-underline-offset:.12em}
-.hero-sub{max-width:650px;color:var(--fg-dim);font-size:clamp(1rem,1.6vw,1.16rem);line-height:1.65;margin-bottom:30px}
+.hero-sub{max-width:650px;color:var(--fg-dim);font-size:clamp(1rem,1.6vw,1.16rem);line-height:1.65;margin-bottom:22px}
+.logo-strip{overflow:hidden;max-width:760px;margin:0 0 28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logo-track{display:flex;align-items:center;gap:0;width:max-content;padding:6px 0;animation:logoLoop 24s linear infinite}
+.logo-strip:hover .logo-track{animation-play-state:paused}
+@keyframes logoLoop{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.logo-item{display:inline-flex;align-items:center;gap:9px;margin-right:44px;font-weight:800;font-size:.98rem;color:var(--fg);white-space:nowrap}
+.logo-item img{width:27px;height:27px;object-fit:contain;display:block}
+@media(prefers-reduced-motion:reduce){.logo-track{animation:none}}
 .hero-meta{display:flex;flex-wrap:wrap;gap:12px;font-size:.86rem;color:var(--fg-dim)}
 .hero-meta>div{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.92);border-radius:999px;padding:10px 16px;box-shadow:0 12px 28px rgba(20,60,35,.08),inset 0 1px 0 rgba(255,255,255,1);backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%)}
 .hero-meta b{color:var(--fg);font-weight:800}
@@ -72,7 +79,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(244,250,245,.88));box-shadow:0 16px 38px rgba(20,60,35,.07),inset 0 1px 0 rgba(255,255,255,1);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(20,60,35,.10)}
 .card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(160deg,#eef7f0,#e2efe5)}
-.card-media img{width:100%;height:100%;object-fit:contain;object-position:center}
+.card-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .card-media .status{position:absolute;top:14px;right:14px;z-index:2}
 .card-media .card-idx{position:absolute;top:14px;left:14px;z-index:2;font-size:.74rem;font-weight:800;color:var(--fg);background:rgba(255,255,255,.92);border:1px solid var(--line);padding:4px 8px;border-radius:999px}
 .card-body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
@@ -95,7 +102,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 @media(max-width:600px){.review-grid{grid-template-columns:1fr}}
 .review-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:pointer;position:relative;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
 .review-card .rc-frame{position:absolute;inset:0 0 42px;background:#f7f8f7;display:flex;align-items:center;justify-content:center}
-.review-card img{max-width:94%;max-height:92%;width:auto;height:auto;object-fit:contain}
+.review-card img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .review-card .rc-cap{position:absolute;bottom:0;left:0;right:0;min-height:42px;padding:10px 14px;font-size:.7rem;font-weight:650;line-height:1.4;color:var(--fg-dim);background:#fff;border-top:1px solid var(--line);z-index:1}
 
 /* pricing */
@@ -120,7 +127,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 @media(max-width:980px){.svc-grid{grid-template-columns:1fr}}
 .svc-card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(244,250,245,.88));box-shadow:0 16px 38px rgba(20,60,35,.07),inset 0 1px 0 rgba(255,255,255,1);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .svc-media{aspect-ratio:16/10;overflow:hidden;position:relative;background:#eef3ef}
-.svc-media img{width:100%;height:100%;object-fit:contain}
+.svc-media img{width:100%;height:100%;object-fit:cover;object-position:center}
 .svc-video-grid{aspect-ratio:16/10;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#eef3ef;padding:8px}
 .svc-video-grid .svc-video{position:relative;display:block;overflow:hidden;cursor:pointer;background:#eef3ef;border-radius:14px}
 .svc-video-grid .svc-video .rc-frame{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
@@ -142,7 +149,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .lab-card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(244,250,245,.88));box-shadow:0 16px 38px rgba(20,60,35,.07),inset 0 1px 0 rgba(255,255,255,1);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s}
 .lab-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(20,60,35,.09)}
 .lab-media{aspect-ratio:4/3;overflow:hidden;position:relative;background:#eef3ef}
-.lab-media img{width:100%;height:100%;object-fit:contain}
+.lab-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .lab-info{padding:15px 17px 17px;display:flex;flex-direction:column;gap:4px}
 .lab-card h4{font-weight:800;font-size:1rem;margin:0;letter-spacing:-.015em}
 .lab-card span{font-size:.72rem;color:var(--fg-faint)}
@@ -160,7 +167,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .statline .k{color:var(--fg-faint);font-size:.72rem;font-weight:800;letter-spacing:.06em}
 .statline .v{color:var(--fg);font-weight:700;text-align:right}
 .about-photo{width:100%;aspect-ratio:1;border-radius:22px;overflow:hidden;margin-bottom:26px;border:1px solid var(--line);background:#eef3ef}
-.about-photo img{width:100%;height:100%;object-fit:contain}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -204,7 +211,7 @@ footer a{text-decoration:none;color:var(--fg-faint)}footer a:hover{color:var(--a
 .lb-info .lb-role{font-size:.76rem;font-weight:700;color:var(--fg-faint)}
 .lb-info h3{font-weight:800;font-size:1.65rem;margin:0;letter-spacing:-.03em}
 .lb-info p{color:var(--fg-dim);font-size:.95rem;line-height:1.7;margin:0}
-.lb-status{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;width:fit-content;padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
+.lb-status{display:none;align-items:center;gap:6px;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;width:fit-content;padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
 .lb-status.live{color:var(--accent);background:var(--accent-soft);border-color:#bfe8cf}
 .lb-store{display:flex;gap:10px;flex-wrap:wrap}
 .lb-store a{font-size:.78rem;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:8px 12px;text-decoration:none}
@@ -263,8 +270,8 @@ body.lb-locked{overflow:hidden}
       <img src="images/headshot.jpg" alt="Christopher Ajibade">
       <div class="ha-txt">Hi, I'm <b>Chris</b>. This is my work.</div>
     </div>
-    <h1 class="hero-title">Your brand, <em>live</em> as an app on iPhone and Android.</h1>
-    <p class="hero-sub">I turn websites, web apps and Shopify stores into mobile apps. I also put apps on the App Store and Google Play. 50+ client projects done. Some are live on both stores now.</p>
+    <h1 class="hero-title">50+ websites and Shopify stores, <em>turned</em> into iPhone and Android apps.</h1>
+    <p class="hero-sub">I turn websites, web apps and Shopify stores into mobile apps. I also put apps on the App Store and Google Play. 50+ client projects done. Some are live on both stores now.</p><div class="logo-strip" aria-label="Tools I work with"><div class="logo-track"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span><span aria-hidden="true" style="display:contents"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span></span></div></div>
     <div class="hero-ctas">
       <a class="btn btn-solid magnetic" href="https://wa.me/2347077779257?text=Hi%20Chris%2C%20I%27d%20like%20to%20book%20a%20free%2015%20minute%20call%20about%20a%20project." target="_blank" rel="noopener">Book a free 15 min call</a>
       <a class="btn btn-ghost magnetic" href="#work">See the work</a>
@@ -574,8 +581,8 @@ body.lb-locked{overflow:hidden}
     el.className = 'card';
     el.setAttribute('data-cursor', 'view');
     var media = p.img
-      ? '<div class="card-media"><img src="'+p.img+'" alt="'+p.name+' screenshot" loading="lazy"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span><span class="status '+(p.live?'live':'build')+'">'+p.status+'</span></div>'
-      : '<div class="card-media placeholder"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span><span class="status build">'+p.status+'</span><span>No picture yet</span></div>';
+      ? '<div class="card-media"><img src="'+p.img+'" alt="'+p.name+' screenshot" loading="lazy"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span></div>'
+      : '<div class="card-media placeholder"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span><span>No picture yet</span></div>';
     el.innerHTML = media +
       '<div class="card-body"><div class="card-role">'+p.role+'</div>'+
       '<h3>'+p.name+'</h3><p>'+p.desc+'</p>'+
