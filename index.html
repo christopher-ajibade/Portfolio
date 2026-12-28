@@ -272,7 +272,6 @@ body.lb-locked{overflow:hidden}
 <section class="hero">
   <canvas id="net"></canvas>
   <div class="wrap hero-inner">
-    </div>
     <h1 class="hero-title">50+ websites and Shopify stores, <em>turned</em> into iPhone and Android apps.</h1>
     <p class="hero-sub">I turn websites, web apps and Shopify stores into mobile apps. I also put apps on the App Store and Google Play. 50+ client projects done. Some are live on both stores now.</p><div class="logo-strip" aria-label="Tools I work with"><div class="logo-track"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span><span aria-hidden="true" style="display:contents"><span class="logo-item"><img src="https://cdn.simpleicons.org/shopify" alt="Shopify logo" loading="lazy">Shopify</span><span class="logo-item"><img src="https://base44.com/logo_v2.svg" alt="Base44 logo" loading="lazy">Base44</span><span class="logo-item"><img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg" alt="Lovable logo" loading="lazy">Lovable</span><span class="logo-item"><img src="https://cdn.simpleicons.org/appstore" alt="App Store logo" loading="lazy">App Store</span><span class="logo-item"><img src="https://cdn.simpleicons.org/googleplay" alt="Google Play logo" loading="lazy">Google Play</span><span class="logo-item"><img src="https://cdn.simpleicons.org/flutter" alt="Flutter logo" loading="lazy">Flutter</span></span></div></div>
     <div class="hero-ctas">
@@ -578,8 +577,8 @@ body.lb-locked{overflow:hidden}
     el.className = 'card';
     el.setAttribute('data-cursor', 'view');
     var media = p.img
-      ? '<div class="card-media"><img src="'+p.img+'" alt="'+p.name+' screenshot" loading="lazy"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span></div>'
-      : '<div class="card-media placeholder"><span class="card-idx">'+String(i+1).padStart(2,'0')+'</span><span>No picture yet</span></div>';
+      ? '<div class="card-media"><img src="'+p.img+'" alt="'+p.name+' screenshot" loading="lazy"></div>'
+      : '<div class="card-media placeholder"><span>No picture yet</span></div>';
     el.innerHTML = media +
       '<div class="card-body"><div class="card-role">'+p.role+'</div>'+
       '<h3>'+p.name+'</h3><p>'+p.desc+'</p>'+
