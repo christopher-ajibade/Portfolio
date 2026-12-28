@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christopher Ajibade</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
@@ -10,7 +15,7 @@
   --ink-on-accent:#ffffff; color-scheme:light;
 }
 *{box-sizing:border-box}
-html{font-size:17.5px}
+html{font-size:17.5px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:
   radial-gradient(900px 520px at 12% -4%, rgba(126,211,160,.58), transparent 62%),
   radial-gradient(820px 520px at 92% 8%, rgba(199,232,190,.62), transparent 60%),
@@ -234,11 +239,14 @@ body.lb-locked{overflow:hidden}
 @media(max-width:480px){
   .wrap{padding-inline:16px}header{top:8px}.navrow{padding-block:13px}
   h1.hero-title{font-size:clamp(2.15rem,10vw,2.8rem)}
+  .hero-sub{font-size:1.02rem;line-height:1.6}
   .hero-meta{gap:16px 22px}.hero-ctas .btn{flex:1;justify-content:center;padding:13px 16px}
   .sec-title{font-size:1.5rem}.price-card{padding:25px 20px}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
+</head>
+<body>
 
 <div id="preloader">
   <div class="pl-rain" id="plRain"></div>
@@ -925,3 +933,6 @@ body.lb-locked{overflow:hidden}
   })();
 })();
 </script>
+
+</body>
+</html>
