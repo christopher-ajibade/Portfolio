@@ -43,7 +43,7 @@ section{padding:18px 0 0;position:relative}
 section>.wrap{background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.92);border-radius:30px;box-shadow:0 28px 70px rgba(20,60,35,.13),inset 0 1px 0 rgba(255,255,255,1),inset 0 -1px 0 rgba(20,60,35,.05);backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%);padding-block:44px}
 .hero{padding-top:18px}
 .hero-inner{padding-block:54px;position:relative;overflow:hidden}
-.hero-inner::before{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:url('https://christopher-ajibade.github.io/Portfolio/images/portrait-bw.jpg') center 18%/cover no-repeat;filter:blur(6px) saturate(.95);opacity:.52;transform:scale(1.08);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);pointer-events:none}
+.hero-inner::before{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:url('images/portrait-bw.jpg') center 18%/cover no-repeat;filter:blur(6px) saturate(.95);opacity:.52;transform:scale(1.08);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 42%,#000 78%);pointer-events:none}
 .hero-inner>*{position:relative;z-index:1}
 @media(max-width:760px){.hero-inner::before{width:78%;opacity:.34}}
 .eyebrow{font-size:.86rem;font-weight:750;letter-spacing:0;text-transform:none;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:20px}
@@ -380,7 +380,7 @@ body.lb-locked{overflow:hidden}
       <p>I build mobile apps with React Native, Expo and Flutter. I build websites with Wix, WordPress, GoDaddy, Base44 and Lovable. I put apps on the App Store and Google Play. I also build the backend, database and automations behind the app, so the full product works, not just the screens.</p>
     </div>
     <div class="reveal">
-      <div class="about-photo"><img src="https://christopher-ajibade.github.io/Portfolio/images/portrait-bw.jpg" alt="Christopher Ajibade portrait"></div>
+      <div class="about-photo"><img src="images/portrait-bw.jpg" alt="Christopher Ajibade portrait"></div>
       <div class="statline"><span class="k">BASED</span><span class="v">Abuja, Federal Capital Territory, Nigeria</span></div>
       <div class="statline"><span class="k">STUDYING</span><span class="v">Industrial Production Eng., FUTA</span></div>
       <div class="statline"><span class="k">MOBILE</span><span class="v">React Native &middot; Expo &middot; Flutter</span></div>
@@ -482,44 +482,44 @@ body.lb-locked{overflow:hidden}
 
   /* ---------------- data (edit this to add or update projects) ---------------- */
   var work = [
-    {name:'AtLink', role:'Client: ATSP S.L.', img:'https://christopher-ajibade.github.io/Portfolio/images/atlink-store-ios.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/atlink-store-ios.jpg','https://christopher-ajibade.github.io/Portfolio/images/atlink-store-android.jpg','https://christopher-ajibade.github.io/Portfolio/images/atlink-hero.jpg','https://christopher-ajibade.github.io/Portfolio/images/atlink-shot2.jpg','https://christopher-ajibade.github.io/Portfolio/images/atlink-shot3.jpg','https://christopher-ajibade.github.io/Portfolio/images/atlink-shot4.jpg'], desc:'App that connects athletes in Spain with sponsors. Live on the App Store and Google Play.', tags:['Base44','iOS','Android','Spain'], status:'Live on App Store & Play Store', live:true},
-    {name:'Behavioral Health Tools', role:'Client: Weingarden Psychological Services', img:'https://christopher-ajibade.github.io/Portfolio/images/weingarden-store-ios.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/weingarden-store-ios.jpg','https://christopher-ajibade.github.io/Portfolio/images/weingarden-store-android.jpg','https://christopher-ajibade.github.io/Portfolio/images/weingarden-feature.jpg','https://christopher-ajibade.github.io/Portfolio/images/cliniciantoolkit.jpg','https://christopher-ajibade.github.io/Portfolio/images/review-weingarden.jpg'], desc:'One app for health workers: care plans, payment checks, an AI guide and health resources. Live on the App Store and Google Play.', tags:['iOS','Android','AI Guide','Health tools'], status:'Live on App Store & Play Store', live:true},
-    {name:'CheckMyLease.ai', role:'Client: Ha Do', img:'https://christopher-ajibade.github.io/Portfolio/images/checkmylease.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/checkmylease.jpg','https://christopher-ajibade.github.io/Portfolio/images/review-checkmylease.jpg'], desc:'Tool that reads a lease and shows hidden risks before the tenant signs. It checks 19 risk areas.', tags:['Base44','Lease check','Stripe'], status:'Live client build', live:true},
-    {name:'HermesGuild', role:'Client: Ha Do', img:'https://christopher-ajibade.github.io/Portfolio/images/hermesguild.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/hermesguild.jpg','https://christopher-ajibade.github.io/Portfolio/images/review-hermesguild.jpg'], desc:'Website where people can find craft training and coding training in one place.', tags:['Base44','Marketplace','Craft + code'], status:'Live client build', live:true},
-    {name:'ScholeSponsor', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/scholesponsor.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/scholesponsor.jpg','https://christopher-ajibade.github.io/Portfolio/images/review-scholesponsor.jpg'], desc:'Website where classrooms ask for what they need, and people in the community pay for it. No login needed.', tags:['Stripe API','Laravel','Website'], status:'Live client build', live:true},
-    {name:'PriceMyCake', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/pricemycake-v2.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/pricemycake-v2.jpg','https://christopher-ajibade.github.io/Portfolio/images/pricemycake-v2-wide.jpg','https://christopher-ajibade.github.io/Portfolio/images/review-pricemycake.jpg'], desc:'Tool that helps bakers set the right price for a cake, down to the price per slice. Later rebuilt as a Flutter app.', tags:['Flutter','HTML/CSS/JS'], status:'Live client build', live:true},
-    {name:'Roxana', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/roxana.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/roxana.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot5.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot6.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot1.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot2.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot3.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana-shot4.jpg'], desc:'App that helps families care for older parents: health checks, medicine times, doctor booking and an AI helper.', tags:['Expo / React Native','Supabase','iOS','Android'], status:'Live', live:true},
-    {name:'ChrisPay', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/chrispay.jpg', desc:'Wallet app for Nigeria: add money, pay bills, buy airtime and use a virtual card.', tags:['Payments','Virtual cards','Flutter'], status:'Live', live:true},
-    {name:'Apex Hub & ApexFlow', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/apexhub.jpg', desc:'App and dashboard that help a sales team track people, levels, leads and results.', tags:['Flutter','Supabase','CRM'], status:'Live', live:true},
-    {name:'Sports Odds Research Tool', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/sportsodds-v2.jpg', images:['https://christopher-ajibade.github.io/Portfolio/images/sportsodds-v2.jpg','https://christopher-ajibade.github.io/Portfolio/images/sportsodds.jpg'], desc:'Tool that checks live college football scores and shows odds that look wrong.', tags:['Base44','Live data','ESPN API'], status:'Live', live:true},
-    {name:'Lavoie Pro Finition Inc.', role:'', img:'https://christopher-ajibade.github.io/Portfolio/images/lavoie.jpg', desc:'French website for a home repair company in Québec. It shows their work and lets people ask for a price.', tags:['Business site','French site'], status:'Live client build', live:true}
+    {name:'AtLink', role:'Client: ATSP S.L.', img:'images/atlink-store-ios.jpg', images:['images/atlink-store-ios.jpg','images/atlink-store-android.jpg','images/atlink-hero.jpg','images/atlink-shot2.jpg','images/atlink-shot3.jpg','images/atlink-shot4.jpg'], desc:'App that connects athletes in Spain with sponsors. Live on the App Store and Google Play.', tags:['Base44','iOS','Android','Spain'], status:'Live on App Store & Play Store', live:true},
+    {name:'Behavioral Health Tools', role:'Client: Weingarden Psychological Services', img:'images/weingarden-store-ios.jpg', images:['images/weingarden-store-ios.jpg','images/weingarden-store-android.jpg','images/weingarden-feature.jpg','images/cliniciantoolkit.jpg','images/review-weingarden.jpg'], desc:'One app for health workers: care plans, payment checks, an AI guide and health resources. Live on the App Store and Google Play.', tags:['iOS','Android','AI Guide','Health tools'], status:'Live on App Store & Play Store', live:true},
+    {name:'CheckMyLease.ai', role:'Client: Ha Do', img:'images/checkmylease.jpg', images:['images/checkmylease.jpg','images/review-checkmylease.jpg'], desc:'Tool that reads a lease and shows hidden risks before the tenant signs. It checks 19 risk areas.', tags:['Base44','Lease check','Stripe'], status:'Live client build', live:true},
+    {name:'HermesGuild', role:'Client: Ha Do', img:'images/hermesguild.jpg', images:['images/hermesguild.jpg','images/review-hermesguild.jpg'], desc:'Website where people can find craft training and coding training in one place.', tags:['Base44','Marketplace','Craft + code'], status:'Live client build', live:true},
+    {name:'ScholeSponsor', role:'', img:'images/scholesponsor.jpg', images:['images/scholesponsor.jpg','images/review-scholesponsor.jpg'], desc:'Website where classrooms ask for what they need, and people in the community pay for it. No login needed.', tags:['Stripe API','Laravel','Website'], status:'Live client build', live:true},
+    {name:'PriceMyCake', role:'', img:'images/pricemycake-v2.jpg', images:['images/pricemycake-v2.jpg','images/pricemycake-v2-wide.jpg','images/review-pricemycake.jpg'], desc:'Tool that helps bakers set the right price for a cake, down to the price per slice. Later rebuilt as a Flutter app.', tags:['Flutter','HTML/CSS/JS'], status:'Live client build', live:true},
+    {name:'Roxana', role:'', img:'images/roxana.jpg', images:['images/roxana.jpg','images/roxana-shot5.jpg','images/roxana-shot6.jpg','images/roxana-shot1.jpg','images/roxana-shot2.jpg','images/roxana-shot3.jpg','images/roxana-shot4.jpg'], desc:'App that helps families care for older parents: health checks, medicine times, doctor booking and an AI helper.', tags:['Expo / React Native','Supabase','iOS','Android'], status:'Live', live:true},
+    {name:'ChrisPay', role:'', img:'images/chrispay.jpg', desc:'Wallet app for Nigeria: add money, pay bills, buy airtime and use a virtual card.', tags:['Payments','Virtual cards','Flutter'], status:'Live', live:true},
+    {name:'Apex Hub & ApexFlow', role:'', img:'images/apexhub.jpg', desc:'App and dashboard that help a sales team track people, levels, leads and results.', tags:['Flutter','Supabase','CRM'], status:'Live', live:true},
+    {name:'Sports Odds Research Tool', role:'', img:'images/sportsodds-v2.jpg', images:['images/sportsodds-v2.jpg','images/sportsodds.jpg'], desc:'Tool that checks live college football scores and shows odds that look wrong.', tags:['Base44','Live data','ESPN API'], status:'Live', live:true},
+    {name:'Lavoie Pro Finition Inc.', role:'', img:'images/lavoie.jpg', desc:'French website for a home repair company in Québec. It shows their work and lets people ask for a price.', tags:['Business site','French site'], status:'Live client build', live:true}
   ];
 
   var lab = [
-    {name:'CardioLife', tag:'Heart doctor booking app', img:'https://christopher-ajibade.github.io/Portfolio/images/cardiolife.jpg'},
-    {name:'MapDeals', tag:'Local deals app', img:'https://christopher-ajibade.github.io/Portfolio/images/mapdeals.jpg'},
-    {name:'Lumora', tag:'Medicine reminder app', img:'https://christopher-ajibade.github.io/Portfolio/images/lumora.jpg'},
-    {name:'Noor', tag:'Muslim lifestyle app', img:'https://christopher-ajibade.github.io/Portfolio/images/noor.jpg'},
-    {name:'GlassCRM', tag:'CRM test build', img:'https://christopher-ajibade.github.io/Portfolio/images/glasscrm.jpg'},
-    {name:'DropFy', tag:'Dropshipping finder', img:'https://christopher-ajibade.github.io/Portfolio/images/dropfy.jpg'},
-    {name:'Jane Clothing Boothe', tag:'Fashion try-on app', img:'https://christopher-ajibade.github.io/Portfolio/images/janeclothing.jpg'},
-    {name:'Aurelia', tag:'Salon booking site', img:'https://christopher-ajibade.github.io/Portfolio/images/aurelia.jpg'},
-    {name:'Museum', tag:'Museum website', img:'https://christopher-ajibade.github.io/Portfolio/images/museum.jpg'},
-    {name:'FinoraAI', tag:'AI finance helper', img:'https://christopher-ajibade.github.io/Portfolio/images/finoraai.jpg'},
-    {name:'ShelterSponsor', tag:'Donation app', img:'https://christopher-ajibade.github.io/Portfolio/images/sheltersponsor.jpg'},
-    {name:'TimeSelfie', tag:'Selfie check-in app', img:'https://christopher-ajibade.github.io/Portfolio/images/timeselfie.jpg'},
-    {name:'UniCart', tag:'Campus shop app', img:'https://christopher-ajibade.github.io/Portfolio/images/unicart.jpg'},
-    {name:'RideHailing', tag:'Ride app test build', img:'https://christopher-ajibade.github.io/Portfolio/images/ridehailing.jpg'},
-    {name:'TeleHealth', tag:'Doctor video app', img:'https://christopher-ajibade.github.io/Portfolio/images/telehealth.jpg'},
-    {name:'FarmerSuper', tag:'Farmer help app', img:'https://christopher-ajibade.github.io/Portfolio/images/farmersuper.jpg'},
-    {name:'FitnessTracker', tag:'Fitness app', img:'https://christopher-ajibade.github.io/Portfolio/images/fitnesstracker.jpg'},
-    {name:'CryptoTracker', tag:'Crypto tracker', img:'https://christopher-ajibade.github.io/Portfolio/images/cryptotracker.jpg'},
-    {name:'RewardsGame', tag:'Rewards game app', img:'https://christopher-ajibade.github.io/Portfolio/images/rewardsgame.jpg'},
-    {name:'StreamingUI', tag:'Video app screens', img:'https://christopher-ajibade.github.io/Portfolio/images/streamingui.jpg'},
-    {name:'TaskManager', tag:'Team task app', img:'https://christopher-ajibade.github.io/Portfolio/images/taskmanager.jpg'},
-    {name:'UXCell', tag:'Design test screens', img:'https://christopher-ajibade.github.io/Portfolio/images/uxcell.jpg'},
-    {name:'Christianah Portfolio', tag:'Client portfolio website', img:'https://christopher-ajibade.github.io/Portfolio/images/christianahportfolio.jpg'},
-    {name:'Aura', tag:'Wellness app', img:'https://christopher-ajibade.github.io/Portfolio/images/aura.jpg'}
+    {name:'CardioLife', tag:'Heart doctor booking app', img:'images/cardiolife.jpg'},
+    {name:'MapDeals', tag:'Local deals app', img:'images/mapdeals.jpg'},
+    {name:'Lumora', tag:'Medicine reminder app', img:'images/lumora.jpg'},
+    {name:'Noor', tag:'Muslim lifestyle app', img:'images/noor.jpg'},
+    {name:'GlassCRM', tag:'CRM test build', img:'images/glasscrm.jpg'},
+    {name:'DropFy', tag:'Dropshipping finder', img:'images/dropfy.jpg'},
+    {name:'Jane Clothing Boothe', tag:'Fashion try-on app', img:'images/janeclothing.jpg'},
+    {name:'Aurelia', tag:'Salon booking site', img:'images/aurelia.jpg'},
+    {name:'Museum', tag:'Museum website', img:'images/museum.jpg'},
+    {name:'FinoraAI', tag:'AI finance helper', img:'images/finoraai.jpg'},
+    {name:'ShelterSponsor', tag:'Donation app', img:'images/sheltersponsor.jpg'},
+    {name:'TimeSelfie', tag:'Selfie check-in app', img:'images/timeselfie.jpg'},
+    {name:'UniCart', tag:'Campus shop app', img:'images/unicart.jpg'},
+    {name:'RideHailing', tag:'Ride app test build', img:'images/ridehailing.jpg'},
+    {name:'TeleHealth', tag:'Doctor video app', img:'images/telehealth.jpg'},
+    {name:'FarmerSuper', tag:'Farmer help app', img:'images/farmersuper.jpg'},
+    {name:'FitnessTracker', tag:'Fitness app', img:'images/fitnesstracker.jpg'},
+    {name:'CryptoTracker', tag:'Crypto tracker', img:'images/cryptotracker.jpg'},
+    {name:'RewardsGame', tag:'Rewards game app', img:'images/rewardsgame.jpg'},
+    {name:'StreamingUI', tag:'Video app screens', img:'images/streamingui.jpg'},
+    {name:'TaskManager', tag:'Team task app', img:'images/taskmanager.jpg'},
+    {name:'UXCell', tag:'Design test screens', img:'images/uxcell.jpg'},
+    {name:'Christianah Portfolio', tag:'Client portfolio website', img:'images/christianahportfolio.jpg'},
+    {name:'Aura', tag:'Wellness app', img:'images/aura.jpg'}
   ];
 
   var stack = ['React Native','Expo','Flutter','Capacitor','App Store & Google Play','Base44','Lovable','Supabase','Node.js','Stripe','Wix','WordPress','GoDaddy','Figma','TypeScript','Tailwind'];
@@ -566,12 +566,12 @@ body.lb-locked{overflow:hidden}
   ];
 
   var reviews = [
-    {name:'App Launch on Google Play and Apple', img:'https://christopher-ajibade.github.io/Portfolio/images/review-weingarden.jpg', cap:'Behavioral Health Tools &middot; "Thanks Christopher, great work!"'},
-    {name:'Full-Stack Developer &mdash; ScholeSponsor.com', img:'https://christopher-ajibade.github.io/Portfolio/images/review-scholesponsor.jpg', cap:'ScholeSponsor &middot; School donation website, no login needed'},
-    {name:'Web Developer &mdash; Check My Lease', img:'https://christopher-ajibade.github.io/Portfolio/images/review-checkmylease.jpg', cap:'CheckMyLease &middot; Lease analysis web tool'},
-    {name:'Web Developer &mdash; HermesGuild', img:'https://christopher-ajibade.github.io/Portfolio/images/review-hermesguild.jpg', cap:'HermesGuild &middot; Dual-track marketplace'},
-    {name:'Single-Page Calculator &mdash; PriceMyCake.com', img:'https://christopher-ajibade.github.io/Portfolio/images/review-pricemycake.jpg', cap:'PriceMyCake &middot; Pricing calculator for bakers'},
-    {name:'Mobile App Deployment', img:'https://christopher-ajibade.github.io/Portfolio/images/review-deployment.jpg', cap:'Lovable, Replit, Base44, Capacitor &middot; "Resolved our Capacitor React app issues faster than expected"'}
+    {name:'App Launch on Google Play and Apple', img:'images/review-weingarden.jpg', cap:'Behavioral Health Tools &middot; "Thanks Christopher, great work!"'},
+    {name:'Full-Stack Developer &mdash; ScholeSponsor.com', img:'images/review-scholesponsor.jpg', cap:'ScholeSponsor &middot; School donation website, no login needed'},
+    {name:'Web Developer &mdash; Check My Lease', img:'images/review-checkmylease.jpg', cap:'CheckMyLease &middot; Lease analysis web tool'},
+    {name:'Web Developer &mdash; HermesGuild', img:'images/review-hermesguild.jpg', cap:'HermesGuild &middot; Dual-track marketplace'},
+    {name:'Single-Page Calculator &mdash; PriceMyCake.com', img:'images/review-pricemycake.jpg', cap:'PriceMyCake &middot; Pricing calculator for bakers'},
+    {name:'Mobile App Deployment', img:'images/review-deployment.jpg', cap:'Lovable, Replit, Base44, Capacitor &middot; "Resolved our Capacitor React app issues faster than expected"'}
   ];
 
   var allProjects = [];
@@ -623,18 +623,18 @@ body.lb-locked{overflow:hidden}
   });
 
   var reviewProfile = document.getElementById('reviewProfile');
-  reviewProfile.innerHTML = '<img src="https://christopher-ajibade.github.io/Portfolio/images/review-profile.jpg" alt="Christopher A. Upwork profile">';
+  reviewProfile.innerHTML = '<img src="images/review-profile.jpg" alt="Christopher A. Upwork profile">';
   reviewProfile.setAttribute('data-cursor','view');
   reviewProfile.addEventListener('click', function(){
-    allProjects.push({name:'Upwork profile', role:'Christopher A. &middot; Abuja, Nigeria', images:['https://christopher-ajibade.github.io/Portfolio/images/review-profile.jpg'], desc:'100% Job Success &middot; Top Rated'});
+    allProjects.push({name:'Upwork profile', role:'Christopher A. &middot; Abuja, Nigeria', images:['images/review-profile.jpg'], desc:'100% Job Success &middot; Top Rated'});
     openLightboxAt(allProjects.length-1);
   });
 
 
   var reviewCrop = {
-    'https://christopher-ajibade.github.io/Portfolio/images/review-weingarden.jpg':18, 'https://christopher-ajibade.github.io/Portfolio/images/review-scholesponsor.jpg':10,
-    'https://christopher-ajibade.github.io/Portfolio/images/review-checkmylease.jpg':22, 'https://christopher-ajibade.github.io/Portfolio/images/review-hermesguild.jpg':11,
-    'https://christopher-ajibade.github.io/Portfolio/images/review-pricemycake.jpg':12, 'https://christopher-ajibade.github.io/Portfolio/images/review-deployment.jpg':0
+    'images/review-weingarden.jpg':20, 'images/review-scholesponsor.jpg':10,
+    'images/review-checkmylease.jpg':22, 'images/review-hermesguild.jpg':11,
+    'images/review-pricemycake.jpg':12, 'images/review-deployment.jpg':0
   };
 
   var reviewGrid = document.getElementById('reviewGrid');
@@ -877,7 +877,7 @@ body.lb-locked{overflow:hidden}
     var camera = new THREE.PerspectiveCamera(50, W/H, 0.1, 100);
     camera.position.set(0,0,15);
 
-    var galleryImgs = ['https://christopher-ajibade.github.io/Portfolio/images/atlink.jpg','https://christopher-ajibade.github.io/Portfolio/images/roxana.jpg','https://christopher-ajibade.github.io/Portfolio/images/chrispay.jpg','https://christopher-ajibade.github.io/Portfolio/images/cardiolife.jpg','https://christopher-ajibade.github.io/Portfolio/images/hermesguild.jpg','https://christopher-ajibade.github.io/Portfolio/images/mapdeals.jpg','https://christopher-ajibade.github.io/Portfolio/images/noor.jpg'];
+    var galleryImgs = ['images/atlink.jpg','images/roxana.jpg','images/chrispay.jpg','images/cardiolife.jpg','images/hermesguild.jpg','images/mapdeals.jpg','images/noor.jpg'];
     var loader = new THREE.TextureLoader();
     var group = new THREE.Group();
     scene.add(group);
