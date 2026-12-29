@@ -81,6 +81,7 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 
 /* work */
 .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.work-grid .card{grid-column:auto}
 @media(max-width:1100px){.work-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.work-grid{grid-template-columns:1fr}}
 .card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(244,250,245,.88));box-shadow:0 16px 38px rgba(20,60,35,.07),inset 0 1px 0 rgba(255,255,255,1);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .25s,box-shadow .25s}
@@ -89,15 +90,16 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .card-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .card-media .status{position:absolute;top:14px;right:14px;z-index:2}
 .card-media .card-idx{position:absolute;top:14px;left:14px;z-index:2;font-size:.74rem;font-weight:800;color:var(--fg);background:rgba(255,255,255,.92);border:1px solid var(--line);padding:4px 8px;border-radius:999px}
-.card-body{padding:17px 18px 19px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card-role{font-size:.68rem;font-weight:700;color:var(--fg-faint)}
-.card h3{font-weight:800;font-size:1.12rem;line-height:1.25;margin:0;letter-spacing:-.025em}
-.card p{color:var(--fg-dim);font-size:.82rem;line-height:1.55;margin:0}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-role{font-size:.64rem;font-weight:700;color:var(--fg-faint)}
+.card h3{font-weight:800;font-size:.98rem;line-height:1.3;margin:0;letter-spacing:-.025em}
+.card p{color:var(--fg-dim);font-size:.78rem;line-height:1.55;margin:0}
 .status{font-size:.64rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 9px;border-radius:999px;border:1px solid var(--line);color:var(--fg-dim);background:rgba(255,255,255,.94);white-space:nowrap}
 .status.live{color:var(--accent);border-color:#bfe8cf;background:var(--accent-soft)}
 .status.build{color:var(--fg-dim)}
+.tag img{width:14px;height:14px;object-fit:contain}.svc-chip img{width:15px;height:15px;object-fit:contain}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:6px}
-.tag{font-size:.64rem;font-weight:650;color:var(--fg-dim);background:#fff;border:1px solid var(--line);padding:5px 9px;border-radius:999px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.6rem;font-weight:650;color:var(--fg-dim);background:#fff;border:1px solid var(--line);padding:5px 9px;border-radius:999px}
 .card-media.placeholder{display:flex;align-items:center;justify-content:center;background:#eef3ef}
 .card-media.placeholder span{font-size:.74rem;color:var(--fg-faint);letter-spacing:.05em;text-transform:uppercase;border:1px dashed var(--line);padding:8px 14px;border-radius:999px;background:#fff}
 
@@ -143,13 +145,13 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .svc-video-grid .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(16,37,26,.10)}
 .svc-video-grid .play span{width:34px;height:34px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
 .svc-video-grid .play svg{width:12px;height:12px;fill:#fff;margin-left:1px}
-.svc-body{padding:0 28px 30px}
-.svc-card .svc-icon{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent);margin:24px 28px 16px}
+.svc-body{padding:22px 24px 26px}
+.svc-card .svc-icon{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent);margin:0 0 14px}
 .svc-card .svc-icon svg{width:20px;height:20px}
-.svc-card h3{font-weight:800;font-size:1.28rem;margin:0 0 10px;letter-spacing:-.02em}
-.svc-card p{color:var(--fg-dim);font-size:.92rem;line-height:1.65;margin:0}
+.svc-card h3{font-weight:800;font-size:1.15rem;margin:0 0 10px;letter-spacing:-.02em}
+.svc-card p{color:var(--fg-dim);font-size:.86rem;line-height:1.6;margin:0}
 .svc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.svc-chips span{font-size:.72rem;font-weight:650;color:var(--fg-dim);background:#fff;border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+.svc-chips span{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:650;color:var(--fg-dim);background:#fff;border:1px solid var(--line);padding:6px 10px;border-radius:999px}
 
 /* lab + stack */
 .lab-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -166,18 +168,18 @@ h1.hero-title em{font-style:normal;color:inherit;text-decoration:underline;text-
 .chip:hover{border-color:#bfe8cf;color:var(--accent);background:var(--accent-soft)}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:stretch}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;max-width:980px;margin-inline:auto}
 @media(max-width:760px){.about-grid{grid-template-columns:1fr}}
 .about-text{display:flex;flex-direction:column;justify-content:center}
-.about-text .sec-label{margin-bottom:30px}
-.about-text p{color:var(--fg-dim);font-size:1.14rem;line-height:2.05;margin:0 0 34px}
+.about-text .sec-label{margin-bottom:18px}
+.about-text p{color:var(--fg-dim);font-size:.98rem;line-height:1.75;margin:0 0 18px}
 .about-text p:last-child{margin-bottom:0}
 .about-text b{color:var(--fg)}
-.statline{display:flex;justify-content:space-between;gap:18px;padding-block:12px;border-top:1px solid var(--line);font-size:.9rem}
+.statline{display:flex;justify-content:space-between;gap:18px;padding-block:9px;border-top:1px solid var(--line);font-size:.84rem}
 .statline:last-child{border-bottom:1px solid var(--line)}
 .statline .k{color:var(--fg-faint);font-size:.72rem;font-weight:800;letter-spacing:.06em}
 .statline .v{color:var(--fg);font-weight:700;text-align:right}
-.about-photo{width:100%;aspect-ratio:4/4.4;border-radius:22px;overflow:hidden;margin-bottom:26px;border:1px solid var(--line);background:#eef3ef}
+.about-photo{width:100%;aspect-ratio:4/3.2;border-radius:18px;overflow:hidden;margin-bottom:16px;border:1px solid var(--line);background:#eef3ef}
 .about-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
 
 /* contact */
@@ -404,8 +406,8 @@ body.lb-locked{overflow:hidden}
 
 <div class="wrap">
   <footer>
-    <span>&copy; <span id="yr"></span> Christopher Ajibade. Built and maintained by me.</span>
-    <span>Work shown is real client and personal work</span>
+    <span>&copy; <span id="yr"></span> Christopher Ajibade</span>
+    <span>Selected projects include client commissions and independent product work.</span>
   </footer>
 </div>
 
@@ -484,13 +486,13 @@ body.lb-locked{overflow:hidden}
     {name:'Behavioral Health Tools', role:'Client: Weingarden Psychological Services', img:'images/weingarden-store-ios.jpg', images:['images/weingarden-store-ios.jpg','images/weingarden-store-android.jpg','images/weingarden-feature.jpg','images/cliniciantoolkit.jpg','images/review-weingarden.jpg'], desc:'One app for health workers: care plans, payment checks, an AI guide and health resources. Live on the App Store and Google Play.', tags:['iOS','Android','AI Guide','Health tools'], status:'Live on App Store & Play Store', live:true},
     {name:'CheckMyLease.ai', role:'Client: Ha Do', img:'images/checkmylease.jpg', images:['images/checkmylease.jpg','images/review-checkmylease.jpg'], desc:'Tool that reads a lease and shows hidden risks before the tenant signs. It checks 19 risk areas.', tags:['Base44','Lease check','Stripe'], status:'Live client build', live:true},
     {name:'HermesGuild', role:'Client: Ha Do', img:'images/hermesguild.jpg', images:['images/hermesguild.jpg','images/review-hermesguild.jpg'], desc:'Website where people can find craft training and coding training in one place.', tags:['Base44','Marketplace','Craft + code'], status:'Live client build', live:true},
-    {name:'ScholeSponsor', role:'Client project', img:'images/scholesponsor.jpg', images:['images/scholesponsor.jpg','images/review-scholesponsor.jpg'], desc:'Website where classrooms ask for what they need, and people in the community pay for it. No login needed.', tags:['Stripe API','Laravel','Website'], status:'Live client build', live:true},
-    {name:'PriceMyCake', role:'Client project', img:'images/pricemycake-v2.jpg', images:['images/pricemycake-v2.jpg','images/pricemycake-v2-wide.jpg','images/review-pricemycake.jpg'], desc:'Tool that helps bakers set the right price for a cake, down to the price per slice. Later rebuilt as a Flutter app.', tags:['Flutter','HTML/CSS/JS'], status:'Live client build', live:true},
-    {name:'Roxana', role:'Personal product', img:'images/roxana.jpg', images:['images/roxana.jpg','images/roxana-shot5.jpg','images/roxana-shot6.jpg','images/roxana-shot1.jpg','images/roxana-shot2.jpg','images/roxana-shot3.jpg','images/roxana-shot4.jpg'], desc:'App that helps families care for older parents: health checks, medicine times, doctor booking and an AI helper.', tags:['Expo / React Native','Supabase','iOS','Android'], status:'Live', live:true},
-    {name:'ChrisPay', role:'Personal product', img:'images/chrispay.jpg', desc:'Wallet app for Nigeria: add money, pay bills, buy airtime and use a virtual card.', tags:['Payments','Virtual cards','Flutter'], status:'Live', live:true},
-    {name:'Apex Hub & ApexFlow', role:'Personal product', img:'images/apexhub.jpg', desc:'App and dashboard that help a sales team track people, levels, leads and results.', tags:['Flutter','Supabase','CRM'], status:'Live', live:true},
-    {name:'Sports Odds Research Tool', role:'Personal product', img:'images/sportsodds-v2.jpg', images:['images/sportsodds-v2.jpg','images/sportsodds.jpg'], desc:'Tool that checks live college football scores and shows odds that look wrong.', tags:['Base44','Live data','ESPN API'], status:'Live', live:true},
-    {name:'Lavoie Pro Finition Inc.', role:'Client website', img:'images/lavoie.jpg', desc:'French website for a home repair company in Québec. It shows their work and lets people ask for a price.', tags:['Business site','French site'], status:'Live client build', live:true}
+    {name:'ScholeSponsor', role:'', img:'images/scholesponsor.jpg', images:['images/scholesponsor.jpg','images/review-scholesponsor.jpg'], desc:'Website where classrooms ask for what they need, and people in the community pay for it. No login needed.', tags:['Stripe API','Laravel','Website'], status:'Live client build', live:true},
+    {name:'PriceMyCake', role:'', img:'images/pricemycake-v2.jpg', images:['images/pricemycake-v2.jpg','images/pricemycake-v2-wide.jpg','images/review-pricemycake.jpg'], desc:'Tool that helps bakers set the right price for a cake, down to the price per slice. Later rebuilt as a Flutter app.', tags:['Flutter','HTML/CSS/JS'], status:'Live client build', live:true},
+    {name:'Roxana', role:'', img:'images/roxana.jpg', images:['images/roxana.jpg','images/roxana-shot5.jpg','images/roxana-shot6.jpg','images/roxana-shot1.jpg','images/roxana-shot2.jpg','images/roxana-shot3.jpg','images/roxana-shot4.jpg'], desc:'App that helps families care for older parents: health checks, medicine times, doctor booking and an AI helper.', tags:['Expo / React Native','Supabase','iOS','Android'], status:'Live', live:true},
+    {name:'ChrisPay', role:'', img:'images/chrispay.jpg', desc:'Wallet app for Nigeria: add money, pay bills, buy airtime and use a virtual card.', tags:['Payments','Virtual cards','Flutter'], status:'Live', live:true},
+    {name:'Apex Hub & ApexFlow', role:'', img:'images/apexhub.jpg', desc:'App and dashboard that help a sales team track people, levels, leads and results.', tags:['Flutter','Supabase','CRM'], status:'Live', live:true},
+    {name:'Sports Odds Research Tool', role:'', img:'images/sportsodds-v2.jpg', images:['images/sportsodds-v2.jpg','images/sportsodds.jpg'], desc:'Tool that checks live college football scores and shows odds that look wrong.', tags:['Base44','Live data','ESPN API'], status:'Live', live:true},
+    {name:'Lavoie Pro Finition Inc.', role:'', img:'images/lavoie.jpg', desc:'French website for a home repair company in Québec. It shows their work and lets people ask for a price.', tags:['Business site','French site'], status:'Live client build', live:true}
   ];
 
   var lab = [
@@ -530,9 +532,9 @@ body.lb-locked{overflow:hidden}
   ];
 
   var services = [
-    {name:'Frontend Development', desc:'The app and website screens your customers see and use every day. Built to work well on real phones, not just look good in a demo.', chips:['React Native','Expo','Flutter','Shopify','Web apps'], icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>'},
-    {name:'Backend &amp; Database', desc:'The part behind the app: user accounts, database, payments and admin tools. Set up right, so you do not need to rebuild it later.', chips:['Supabase','Node.js','Stripe','Auth','APIs','Database design'], icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg>'},
-    {name:'CRM &amp; Workflow Automation', desc:'I connect your tools so leads and data move on their own. Less copy and paste. Less manual work for you and your team.', chips:['n8n','Make','Zapier','Python / Tkinter','Excel / VBA automation'], img:'images/automation.jpg', icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5L11 16M15.5 7.5L13 16M9 6h6"/></svg>'}
+    {name:'Frontend Development', desc:'The app and website screens your customers see and use every day. Built to work well on real phones, not just look good in a demo.', chips:['React Native','Expo','Flutter','Shopify','Web apps'], img:'https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=900', icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>'},
+    {name:'Backend &amp; Database', desc:'The part behind the app: user accounts, database, payments and admin tools. Set up right, so you do not need to rebuild it later.', chips:['Supabase','Node.js','Stripe','Auth','APIs','Database design'], img:'https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=900', icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg>'},
+    {name:'CRM &amp; Workflow Automation', desc:'I connect your tools so leads and data move on their own. Less copy and paste. Less manual work for you and your team.', chips:['n8n','Make','Zapier','Python / Tkinter','Excel / VBA automation'], img:'https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=900', icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5L11 16M15.5 7.5L13 16M9 6h6"/></svg>'}
   ];
 
   var svcPricing = [
@@ -577,8 +579,32 @@ body.lb-locked{overflow:hidden}
     allProjects.push({name:p.name, role:p.role, images:p.images||(p.img?[p.img]:[]), desc:p.desc, tags:p.tags, status:p.status, live:p.live, stores:p.stores});
   });
   lab.forEach(function(p){
-    allProjects.push({name:p.name, role:'Test build', images:p.img?[p.img]:[], desc:p.tag+'. Test build. Not client work.', tags:[p.tag]});
+    allProjects.push({name:p.name, role:'', images:p.img?[p.img]:[], desc:p.tag+'. Test build. Not client work.', tags:[p.tag]});
   });
+
+
+  var toolLogos = {
+    'React Native':'https://cdn.simpleicons.org/react','Expo':'https://cdn.simpleicons.org/expo',
+    'Flutter':'https://cdn.simpleicons.org/flutter','Capacitor':'https://cdn.simpleicons.org/capacitor',
+    'App Store':'https://cdn.simpleicons.org/appstore','Google Play':'https://cdn.simpleicons.org/googleplay',
+    'Shopify':'https://cdn.simpleicons.org/shopify','Base44':'https://base44.com/logo_v2.svg',
+    'Lovable':'https://brandlogos.sgp1.digitaloceanspaces.com/svg/bxl/lovable.svg',
+    'Replit':'https://cdn.simpleicons.org/replit','Supabase':'https://cdn.simpleicons.org/supabase',
+    'Node.js':'https://cdn.simpleicons.org/nodedotjs','Stripe':'https://cdn.simpleicons.org/stripe',
+    'Stripe API':'https://cdn.simpleicons.org/stripe','Laravel':'https://cdn.simpleicons.org/laravel',
+    'HTML/CSS/JS':'https://cdn.simpleicons.org/html5','iOS':'https://cdn.simpleicons.org/apple',
+    'Android':'https://cdn.simpleicons.org/android','Wix':'https://cdn.simpleicons.org/wix',
+    'WordPress':'https://cdn.simpleicons.org/wordpress','GoDaddy':'https://cdn.simpleicons.org/godaddy',
+    'Figma':'https://cdn.simpleicons.org/figma','TypeScript':'https://cdn.simpleicons.org/typescript',
+    'Tailwind':'https://cdn.simpleicons.org/tailwindcss','n8n':'https://cdn.simpleicons.org/n8n',
+    'Make':'https://cdn.simpleicons.org/make','Zapier':'https://cdn.simpleicons.org/zapier',
+    'GitHub':'https://cdn.simpleicons.org/github','Python / Tkinter':'https://cdn.simpleicons.org/python'
+  };
+  function toolTag(t, cls){
+    var src = toolLogos[t];
+    var img = src ? '<img src="'+src+'" alt="'+t+' logo" loading="lazy">' : '';
+    return '<span class="'+cls+'">'+img+t+'</span>';
+  }
 
   var workGrid = document.getElementById('workGrid');
   work.forEach(function(p,i){
@@ -589,9 +615,9 @@ body.lb-locked{overflow:hidden}
       ? '<div class="card-media"><img src="'+p.img+'" alt="'+p.name+' screenshot" loading="lazy"></div>'
       : '<div class="card-media placeholder"><span>No picture yet</span></div>';
     el.innerHTML = media +
-      '<div class="card-body"><div class="card-role">'+p.role+'</div>'+
+      '<div class="card-body">'+(p.role?'<div class="card-role">'+p.role+'</div>':'')+
       '<h3>'+p.name+'</h3><p>'+p.desc+'</p>'+
-      '<div class="tags">'+p.tags.map(function(t){return '<span class="tag">'+t+'</span>'}).join('')+'</div></div>';
+      '<div class="tags">'+p.tags.map(function(t){return toolTag(t,'tag')}).join('')+'</div></div>';
     (function(idx){ el.addEventListener('click', function(){ openLightboxAt(idx); }); })(i);
     workGrid.appendChild(el);
   });
@@ -611,7 +637,7 @@ body.lb-locked{overflow:hidden}
     el.setAttribute('data-cursor','view');
     el.innerHTML = '<div class="rc-frame"><img src="'+r.img+'" alt="'+r.name+' Upwork review" loading="lazy"></div><span class="rc-cap">'+r.cap+'</span>';
     el.addEventListener('click', function(){
-      allProjects.push({name:r.name, role:'Upwork client review', images:[r.img], desc:r.cap.replace(/&middot;/g,'·').replace(/<[^>]+>/g,'').replace(/&mdash;/g,'—')});
+      allProjects.push({name:r.name, role:'', images:[r.img], desc:r.cap.replace(/&middot;/g,'·').replace(/<[^>]+>/g,'').replace(/&mdash;/g,'—')});
       openLightboxAt(allProjects.length-1);
     });
     reviewGrid.appendChild(el);
@@ -657,7 +683,7 @@ body.lb-locked{overflow:hidden}
       '<div class="svc-body"><div class="svc-icon">'+s.icon+'</div>'+
       '<h3>'+s.name+'</h3>'+
       '<p>'+s.desc+'</p>'+
-      '<div class="svc-chips">'+s.chips.map(function(c){return '<span>'+c+'</span>'}).join('')+'</div></div>';
+      '<div class="svc-chips">'+s.chips.map(function(c){return toolTag(c,'svc-chip')}).join('')+'</div></div>';
     svcGrid.appendChild(el);
   });
 
