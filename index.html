@@ -630,12 +630,19 @@ body.lb-locked{overflow:hidden}
     openLightboxAt(allProjects.length-1);
   });
 
+
+  var reviewCrop = {
+    'images/review-weingarden.jpg':15, 'images/review-scholesponsor.jpg':10,
+    'images/review-checkmylease.jpg':20, 'images/review-hermesguild.jpg':11,
+    'images/review-pricemycake.jpg':16, 'images/review-deployment.jpg':0
+  };
+
   var reviewGrid = document.getElementById('reviewGrid');
   reviews.forEach(function(r){
     var el = document.createElement('div');
     el.className = 'review-card';
     el.setAttribute('data-cursor','view');
-    el.innerHTML = '<div class="rc-frame"><img src="'+r.img+'" alt="'+r.name+' Upwork review" loading="lazy"></div><span class="rc-cap">'+r.cap+'</span>';
+    el.innerHTML = '<div class="rc-frame"><img style="clip-path:inset(0 0 '+(reviewCrop[r.img]||0)+'% 0)" src="'+r.img+'" alt="'+r.name+' Upwork review" loading="lazy"></div><span class="rc-cap">'+r.cap+'</span>';
     el.addEventListener('click', function(){
       allProjects.push({name:r.name, role:'', images:[r.img], desc:r.cap.replace(/&middot;/g,'·').replace(/<[^>]+>/g,'').replace(/&mdash;/g,'—')});
       openLightboxAt(allProjects.length-1);
@@ -791,6 +798,7 @@ body.lb-locked{overflow:hidden}
       lbImg.style.display = '';
       lbNoImg.style.display = 'none';
       lbImg.src = lbImages[lbIndex];
+      lbImg.style.clipPath = 'inset(0 0 '+(reviewCrop[lbImages[lbIndex]]||0)+'% 0)';
     } else {
       lbImg.style.display = 'none';
       lbNoImg.style.display = '';
